@@ -1,1 +1,12 @@
 # ASSIGNMENT1-DATA-EXPLORATION
+Total price of the products: =SUM(D:D)
+Total no:of products:=COUNTA(B2:B35)
+Average price of products: =AVERAGE(D:D)
+Minimum price among all products: =MIN(D2:D35)
+Maximum price among all products: =MAX(D2:D35)
+Product categorisation with price range: =IF(D2>=500,"High Price","Standard Price")
+Total price of products in Electronics category: =SUMIF(F2:F35,"Electronics",D2:D35)
+No:of products with price less than 100$: =COUNTIF(D2:D35,"<100")
+new column as Day with left function: =LEFT(A3,2)
+new column as country code with right function: =RIGHT(A3,2)
+new column as month with mid function: =MID(A2,4,3)
